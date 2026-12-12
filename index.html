@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Список задач</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Список задач</h1>
+    <div class="notebook">
+      <form id="task-form">
+        <label for="task-text">Новая задача</label>
+        <div class="entry">
+          <input id="task-text" type="text" placeholder="Например, отправить письмо"
+            autocomplete="off" aria-describedby="input-error">
+          <button type="submit">Добавить</button>
+        </div>
+        <p id="input-error" role="alert" hidden>Введите название задачи.</p>
+        <p id="storage-error" role="status" hidden></p>
+      </form>
+
+      <section aria-labelledby="list-title">
+        <header class="list-header">
+          <h2 id="list-title">Мои задачи</h2>
+          <span id="task-count" role="status"></span>
+        </header>
+        <ul id="tasks"></ul>
+        <p id="empty">Список пока пуст. Добавьте первую задачу.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
